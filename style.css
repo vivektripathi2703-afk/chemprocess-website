@@ -38,3 +38,4 @@ img{display:block;max-width:100%}
 @media(max-width:600px){.gallery{grid-template-columns:1fr}}
 .banner{height:auto;aspect-ratio:40/21;max-height:80vh;object-position:center 30%}
 .gallery img{aspect-ratio:3/2;height:auto;object-fit:cover}.gallery figure:nth-child(2) img{object-position:center 80%}
+@media(min-width:601px){.gallery{grid-template-columns:1fr 1fr;max-width:1100px}}
